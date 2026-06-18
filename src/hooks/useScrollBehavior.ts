@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import type { LegendListRef } from '@legendapp/list';
+import type { LegendListRef } from '@legendapp/list/react-native';
 import {
   calculateScrollOffsetForNewMessage,
   shouldScrollToNewMessage,

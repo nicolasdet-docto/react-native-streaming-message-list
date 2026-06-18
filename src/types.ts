@@ -3,7 +3,7 @@ import type {
   LegendListRenderItemProps,
   LegendListProps,
   LegendListRef,
-} from '@legendapp/list';
+} from '@legendapp/list/react-native';
 
 export type WhitespacePhase =
   | 'none'

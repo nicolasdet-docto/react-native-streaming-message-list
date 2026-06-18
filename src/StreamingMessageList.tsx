@@ -5,8 +5,8 @@ import type {
   NativeScrollEvent,
   NativeSyntheticEvent,
 } from 'react-native';
-import { LegendList } from '@legendapp/list';
-import type { LegendListRef } from '@legendapp/list';
+import { LegendList } from '@legendapp/list/react-native';
+import type { LegendListRef } from '@legendapp/list/react-native';
 import { usePlaceholderState } from './hooks/usePlaceholderState';
 import { useScrollBehavior } from './hooks/useScrollBehavior';
 import { isWhitespaceInViewport } from './scrollCalculations';

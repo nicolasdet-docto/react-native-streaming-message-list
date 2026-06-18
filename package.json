@@ -1,6 +1,6 @@
 {
   "name": "react-native-streaming-message-list",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "React Native message list with ChatGPT or Claude-style smart scrolling for incremental/streaming-like updates",
   "main": "./lib/commonjs/index.js",
   "module": "./lib/module/index.js",
@@ -64,7 +64,7 @@
     "conversational-ui"
   ],
   "dependencies": {
-    "@legendapp/list": "^2.0.19",
+    "@legendapp/list": "^3.0.0",
     "lodash.debounce": "^4.0.8",
     "react-compiler-runtime": "^1.0.0"
   },
